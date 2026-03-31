@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://landcruiseraccessories.vercel.app/sitemap.xml
